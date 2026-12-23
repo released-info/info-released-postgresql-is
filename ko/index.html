@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ko">
+<!--timestamp=1798048652-->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="../theme.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400&display=swap" rel="stylesheet">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1473157258033791"
+          crossorigin="anonymous"></script>
+  
+  <title>
+    PostgreSQL 20, 출시되었나요?
+  </title>
+  <link rel="icon" href="https://released.info/assets/img/technologies/postgresql/postgresql-icon.png" type="image/svg+xml">
+  <meta name="description" content="PostgreSQL 20, 출시되었나요?">
+  <meta name="keywords" content="PostgreSQL, DB, database, sql">
+  <meta name="robots" content="index, follow">
+
+  
+  <link rel="canonical" href="https://is.postgresql.released.info/ko/">
+  
+  <link rel="alternate" hreflang="en" href="https://is.postgresql.released.info/">
+  
+  <link rel="alternate" hreflang="es" href="https://is.postgresql.released.info/es/">
+  
+  <link rel="alternate" hreflang="pt" href="https://is.postgresql.released.info/pt/">
+  
+  <link rel="alternate" hreflang="de" href="https://is.postgresql.released.info/de/">
+  
+  <link rel="alternate" hreflang="fr" href="https://is.postgresql.released.info/fr/">
+  
+  <link rel="alternate" hreflang="it" href="https://is.postgresql.released.info/it/">
+  
+  <link rel="alternate" hreflang="pl" href="https://is.postgresql.released.info/pl/">
+  
+  <link rel="alternate" hreflang="nb" href="https://is.postgresql.released.info/no/">
+  
+  <link rel="alternate" hreflang="sv" href="https://is.postgresql.released.info/sv/">
+  
+  <link rel="alternate" hreflang="fi" href="https://is.postgresql.released.info/fi/">
+  
+  <link rel="alternate" hreflang="ru" href="https://is.postgresql.released.info/ru/">
+  
+  <link rel="alternate" hreflang="nl" href="https://is.postgresql.released.info/nl/">
+  
+  <link rel="alternate" hreflang="uk" href="https://is.postgresql.released.info/uk/">
+  
+  <link rel="alternate" hreflang="tr" href="https://is.postgresql.released.info/tr/">
+  
+  <link rel="alternate" hreflang="ja" href="https://is.postgresql.released.info/ja/">
+  
+  <link rel="alternate" hreflang="zh-Hans" href="https://is.postgresql.released.info/zh/">
+  
+  <link rel="alternate" hreflang="ko" href="https://is.postgresql.released.info/ko/">
+  
+  <link rel="alternate" hreflang="id" href="https://is.postgresql.released.info/id/">
+  
+  <link rel="alternate" hreflang="vi" href="https://is.postgresql.released.info/vi/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://is.postgresql.released.info/">
+  
+
+  <!-- facebook -->
+  <meta property="og:url" content="https://is.postgresql.released.info/ko/" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PostgreSQL 20, 출시되었나요?" />
+  <meta property="og:description" content="PostgreSQL 20 버전은 출시되지 않았습니다. 아직 기다리는 중! #released.info" />
+  <meta property="og:image" content="https://released.info/assets/img/technologies/postgresql/PostgreSQL-logo.png" />
+
+  <!-- twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="ReleasedInfo" />
+  <meta name="twitter:title" content="PostgreSQL 20, 출시되었나요?" />
+  <meta name="twitter:description" content="PostgreSQL 20 버전은 출시되지 않았습니다. 아직 기다리는 중! #released.info" />
+  <meta name="twitter:image" content="https://released.info/assets/img/technologies/postgresql/PostgreSQL-logo.png" />
+
+  <meta name="url" content="https://is.postgresql.released.info/ko/" />
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WBTV53QWXQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WBTV53QWXQ');
+  </script>
+</head>
+
+<body>
+
+  <input id="released-days" type="hidden" value="-1" />
+
+  <details class="language-menu">
+    <summary aria-label="언어: 한국어"><i class="bi bi-globe"></i> <span>한국어</span></summary>
+    <div class="language-menu-items">
+      
+      <a href="/" lang="en" hreflang="en">English</a>
+      
+      <a href="/es/" lang="es" hreflang="es">Español</a>
+      
+      <a href="/pt/" lang="pt" hreflang="pt">Português</a>
+      
+      <a href="/de/" lang="de" hreflang="de">Deutsch</a>
+      
+      <a href="/fr/" lang="fr" hreflang="fr">Français</a>
+      
+      <a href="/it/" lang="it" hreflang="it">Italiano</a>
+      
+      <a href="/pl/" lang="pl" hreflang="pl">Polski</a>
+      
+      <a href="/no/" lang="nb" hreflang="nb">Norsk</a>
+      
+      <a href="/sv/" lang="sv" hreflang="sv">Svenska</a>
+      
+      <a href="/fi/" lang="fi" hreflang="fi">Suomi</a>
+      
+      <a href="/ru/" lang="ru" hreflang="ru">Русский</a>
+      
+      <a href="/nl/" lang="nl" hreflang="nl">Nederlands</a>
+      
+      <a href="/uk/" lang="uk" hreflang="uk">Українська</a>
+      
+      <a href="/tr/" lang="tr" hreflang="tr">Türkçe</a>
+      
+      <a href="/ja/" lang="ja" hreflang="ja">日本語</a>
+      
+      <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      
+      <a href="/ko/" lang="ko" hreflang="ko"
+         aria-current="true">한국어</a>
+      
+      <a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      
+      <a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a>
+      
+    </div>
+  </details>
+
+  <main role="main">
+    <a href="https://released.info/ko/index.html" class="go-back"><i class="bi bi-arrow-left"></i></a>
+
+    <section class="released-info">
+      <div class="container-lg">
+        <ul class="social-links">
+          <li>
+            <a class="share-linkedin" target="_blank">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </li>
+          <li>
+            <a class="share-facebook" target="_blank">
+              <i class="bi bi-facebook"></i>
+            </a>
+          </li>
+          <li>
+            <a class="share-twitter" target="_blank">
+              <i class="bi bi-twitter"></i>
+            </a>
+          </li>
+        </ul>
+        <h2>
+          PostgreSQL 20, 출시되었나요?
+        </h2>
+        <div class="row">
+          <div class="col-lg-8">
+
+            <div id="logo">
+              <span role="img" aria-label="PostgreSQL 로고"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/postgresql/PostgreSQL-logo.png&#39;);">
+              </span>
+            </div>
+
+            <!-- CHOOSE ONE OF BELOW SECTIONS HERE -->
+
+            
+            
+            <!-- A counter that reached zero falls back to "Not Yet" instead of an empty box until the state is updated -->
+            <span>
+              <div class="white-box" id="not-yet">아직이에요</div>
+            </span>
+            
+
+            <!-- END -->
+
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <h3 id="highlightTextDescription1">
+              PostgreSQL 20 버전은 <span class="btn-primary">2027년 9월</span> 중 출시될 예정입니다
+            </h3>
+          </div>
+          <div class="col-lg-8">
+            <h4 id="highlightTextDescription2">
+              PostgreSQL 19 버전은 <span class="btn-primary">2026년 11월 19일</span>에 출시되었습니다
+            </h4>
+          </div>
+        </div>
+        <div class="text-center">
+          <a class="share-twitter" target="_blank">
+            <i class="bi bi-twitter"></i>
+            트윗하기
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <div class="container-lg">
+        <h2>
+          PostgreSQL 19 살펴보기
+        </h2>
+        <div class="row mb-5">
+          <div class="col-md-5">
+
+            <ul>
+              <li>
+                CONCURRENTLY 옵션을 지원하는 REPACK 명령
+              </li>
+            </ul>
+
+            <ul>
+              <li>
+                병렬 autovacuum
+              </li>
+            </ul>
+
+            <ul>
+              <li>
+                안정적인 쿼리 계획을 위한 pg_plan_advice 확장
+              </li>
+            </ul>
+
+          </div>
+          <div class="col-md-5">
+            <ul>
+              <li>
+                스탠바이에서 read-your-writes를 보장하는 WAIT 명령
+              </li>
+            </ul>
+            <ul>
+              <li>
+                논리적 복제의 시퀀스 복제
+              </li>
+            </ul>
+            <ul>
+              <li>
+                INSERT ... ON CONFLICT DO SELECT
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="text-center">
+          <a target="_blank" href="https://www.postgresql.org/docs/19/release-19.html" class="btn btn-primary btn-lg">더 읽기</a>
+        </div>
+      </div>
+      <div class="logo-container">
+        <span role="img" aria-label="PostgreSQL 로고"
+          style="background-image: url(&#39;https://released.info/assets/img/technologies/postgresql/PostgreSQL-logo2.png&#39;);">
+        </span>
+      </div>
+    </section>
+
+    <section class="posts-section">
+      <div class="container-lg">
+        <h2>
+          PostgreSQL에 대해 더 읽어보기
+        </h2>
+        <div class="row">
+
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="도서: The art of PostgreSQL"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/postgresql/book-the-art-of-postgreSQL.jpg&#39;);">
+                <a target="_blank" href="https://theartofpostgresql.com/">
+                  <span>
+                    The art of PostgreSQL
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="도서: Mastering PostgreSQL 13"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/postgresql/book-mastering-postgreSQL-13.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/Hans-Jurgen-Schonig/dp/1800567499?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=9e60cf486a786aa798c48b25cedceb4c&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Mastering PostgreSQL 13
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="도서: PostgreSQL Query Optimization"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/postgresql/book-PostgreSQL-Query-Optimization.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/Henrietta-Dombrovskaya/dp/1484268849?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=e6a04af9c0836652f4698f28fac1d79a&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    PostgreSQL Query Optimization
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="도서: PostgreSQL 12 High Availability Cookbook"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/postgresql/PostgreSQL-12-High-Availability-Cookbook.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/Shaun-Thomas/dp/1838984852?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=c1ce3a08aa574b1f61b1211671ec25b3&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    PostgreSQL 12 High Availability Cookbook
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="도서: PostgreSQL 2nd Edition"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/postgresql/PostgreSQL-2nd-Edition.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/Korry-Douglas/dp/B01JNZHU64?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=39fee944ecf29ef08425a8d16eeecd3b&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    PostgreSQL 2nd Edition
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="도서: PostgreSQL for Data Architects"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/postgresql/PostgreSQL-for-Data-Architects.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/Jayadevan-Maymala/dp/1783288604?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=f72b937932fa21f015a9e22832acecc0&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    PostgreSQL for Data Architects
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+
+        </div>
+
+        <div class="newsletter">
+          <div class="mail">
+    <h2>뉴스레터</h2>
+    <!-- Begin Mailchimp Signup Form -->
+    <div id="mc_embed_signup">
+      <form
+        action="https://released.us6.list-manage.com/subscribe/post?u=0428faa28beab3ea9ff42ad78&amp;id=9cb5e584d5"
+        method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate"
+        target="_blank" novalidate>
+        <div id="mc_embed_signup_scroll">
+          <label for="mce-EMAIL">출시 소식을 놓치지 않도록 뉴스레터를 구독하세요 (스팸은 절대 보내지 않습니다)</label>
+          <div id="input-container">
+            <input type="email" value="" name="EMAIL" class="email form-control" id="mce-EMAIL"
+              placeholder="이메일 주소" required>
+            <input type="submit" value="구독하기" name="subscribe" id="mc-embedded-subscribe" disabled
+              class="button btn btn-warning">
+          </div>
+          <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+          <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text"
+              name="b_0428faa28beab3ea9ff42ad78_9cb5e584d5" tabindex="-1" value=""></div>
+        </div>
+      </form>
+    </div>
+    <!--End mc_embed_signup-->
+  </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about-section" data-read-more="더 읽기">
+      <div class="container-lg">
+        <div>
+  <h1>버전</h1>
+  사용 중인 PostgreSQL 데이터베이스 서버 버전은 터미널에서 다음 명령을 실행하여 확인할 수 있습니다:
+  <pre>SELECT version();</pre>
+  그러면 실행 중인 PostgreSQL 버전이 포함된 문자열이 반환됩니다.
+  <h1>PostgreSQL 소개</h1>
+  Postgres라고도 하는 PostgreSQL은 무료 오픈 소스 관계형 데이터베이스 관리 시스템(RDBMS)입니다.
+  PostgreSQL은 SQL 기반 관계형 데이터베이스 관리 시스템의 매우 흥미로운 사례입니다.
+  이 소프트웨어는 캘리포니아 대학교 버클리에 뿌리를 두고 있으며, 1986년에 이곳에서 Ingres 데이터베이스의 후속으로 POSTGRES 프로젝트가 시작되었습니다.
+  1996년이 되어서야 널리 사용되는 쿼리 언어를 지원하겠다는 의지를 반영하여 이름이 PostgreSQL로 바뀌었습니다.
+  PostgreSQL의 사례는 매우 흥미롭습니다. Microsoft SQL Server, MySQL 등 대부분의 유사한 소프트웨어가 엔터프라이즈 솔루션을
+  지향하는 상황에서도, PostgreSQL은 누구나 사용할 수 있는 무료 오픈 소스 소프트웨어를 제공하는 데 전념하고 있기 때문입니다.
+  물론 PostgreSQL은 다른 서비스가 제공하는 거의 무한한 확장성을 제공하지는 않지만, 산업적인 규모의 데이터를 생성하지 않는 많은
+  소규모 개발자나 사업자에게는 매력적인 선택입니다.<br />
+  <div id="hidden-about">
+    <br />
+    이 소프트웨어는 관계형 데이터베이스 관리 시스템(RDBMS)이며, 같은 종류의 다른 모든 소프트웨어와 매우 비슷한 용도로 사용됩니다.
+    그 목표는 정리된 데이터 몇 메가바이트에서 정보 전체 수 기가바이트에 이르는 데이터를 저장할 수 있게 하는 것입니다. 특정 언어로
+    작성된 쿼리를 사용하면 의사 결정이나 특정 현상의 이해에 데이터의 힘을 활용할 수 있는 방식으로 정보를 조회하고 수정하고 사용할
+    수 있습니다. PostgreSQL은 보다 학술적인 데이터 과학 연구에도 활용됩니다. 다른 유료 소프트웨어보다 비용을 줄일 수 있고 학계
+    사람들이 개발하고 유지 관리하므로 당연한 일입니다.<br />
+    <br />
+    PostgreSQL에는 JSON과 SQL 언어를 모두 지원한다는 특별한 기능이 있습니다. 즉, 데이터를 비관계형 방식과 관계형 방식으로 모두
+    저장하고 불러올 수 있습니다. 따라서 배경과 경험이 다양한 대부분의 개발자가 자신에게 익숙한 방식으로 데이터를 쿼리하면서, 스스로
+    "가장 발전된 데이터 관리 시스템"이라고 내세우는 이 소프트웨어의 장점을 최대한 누릴 수 있습니다.
+    또 다른 흥미로운 특징은 PostgreSQL이 엔터프라이즈 솔루션만을 목표로 하지는 않지만, Instagram이나 비중은 더 작지만 UBER처럼
+    데이터를 저장하는 데 PostgreSQL을 부분적으로 사용하는 기술 기업도 있다는 것입니다.<br />
+    <h3>릴리스</h3>
+    PostgreSQL의 첫 번째 버전은 1996년에 출시되었으며 오늘날까지 계속 업데이트되고 있습니다.
+    현재 메이저 버전은 2025년 9월 25일에 출시된 PostgreSQL 18입니다(최신 마이너 버전은 2026년 8월 13일의 18.6). PostgreSQL 19는 베타 단계에 있으며(2026년 9월 24일 Beta 4), 최종 릴리스는 2026년 10월 말경으로 예상됩니다.
+  </div>
+</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- paths should be set to assets in main domain folder -->
+  <footer class="footer-dark">
+    <div class="container-lg">
+    <ul class="social-links">
+      <li>
+        <a href="https://www.facebook.com/Releasedinfo-102741385375480/" rel="nofollow noopener">
+          <i class="bi bi-facebook"></i>
+        </a>
+      </li>
+      <li>
+        <a href="https://twitter.com/ReleasedInfo" rel="nofollow noopener">
+          <i class="bi bi-twitter"></i>
+        </a>
+      </li>
+    </ul>
+    <ul>
+      <li class="highlight">
+        <a href="https://released.info/ko/index.html">
+          <i class="bi bi-clock"></i> released.info
+        </a>
+      </li>
+      <li>
+        <a href="https://blog.released.info/ko/">블로그</a>
+      </li>
+      <li>
+        <a href="https://released.info/ko/terms.html">이용 약관</a>
+      </li>
+      <li>
+        <a href="https://released.info/ko/mission.html">미션</a>
+      </li>
+      <li>
+        <a href="https://released.info/ko/privacy.html">개인정보 처리방침</a>
+      </li>
+      <li>
+        <a href="https://released.info/ko/faq.html">자주 묻는 질문</a>
+      </li>
+      <li>
+        <a href="https://released.info/ko/contact.html">문의하기</a>
+      </li>
+    </ul>
+  </div>
+  </footer>
+
+  <!-- paths should be set to assets in main domain folder -->
+  <script src="https://released.info/assets/js/vendor/jquery-3.6.0.min.js"></script>
+  <script src="https://released.info/assets/js/vendor/jquery.confetti.js"></script>
+  <script src="https://released.info/assets/js/vendor/odometer.min.js"></script>
+  <script src="https://released.info/assets/js/shared.js"></script>
+  <script src="https://released.info/assets/js/technology.js"></script>
+</body>
+
+</html>
